@@ -1,0 +1,84 @@
+# Environment files and local credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+secrets/
+credentials/
+
+# Python environments, bytecode, and test/tool caches
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# JavaScript dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# IDE and editor state
+.vscode/
+.idea/
+.vscode-test/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+# Database files and exports (keep schema, migration, and seed .sql sources)
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+*.sql.dump
+*.sql.bak
+*.sql.backup
+*-dump.sql
+*_dump.sql
+*-backup.sql
+*_backup.sql
+dump.sql
+backup.sql
+*.mysql
+
+# Private keys, certificates, and credential bundles
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
